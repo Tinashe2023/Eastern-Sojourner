@@ -166,7 +166,7 @@ const GEOFENCE_ZONES = [
         description: 'Mountain terrain — weather can change rapidly, landslide risk during monsoon'
     },
 
-    // ── LPU Campus Zones (Punjab — Demo / Testing) ──────────────────────
+    
     {
         id: 'lpu-block-36',
         name: 'LPU Block 36 — School of Electronics',
