@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -26,6 +26,22 @@
   </script>
 </head>
 <body class="bg-gray-900 text-gray-100">
+  <!-- Cookie consent and consent-gated Google Analytics -->
+  <script type="text/javascript" src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js" charset="UTF-8"></script>
+  <script type="text/javascript" charset="UTF-8">
+    document.addEventListener('DOMContentLoaded', function () {
+      cookieconsent.run({"notice_banner_type":"simple","consent_type":"express","palette":"dark","language":"en","page_load_consent_levels":["strictly-necessary"],"website_name":"https://tinashe2023.github.io/Eastern-Sojourner/","website_privacy_policy_url":"https://tinashe2023.github.io/Eastern-Sojourner/privacy-policy.html"});
+    });
+  </script>
+  <script type="text/plain" data-cookie-consent="tracking" async src="https://www.googletagmanager.com/gtag/js?id=G-GM40D99YPE"></script>
+  <script type="text/plain" data-cookie-consent="tracking">
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GM40D99YPE');
+  </script>
+  <noscript>Free cookie consent management tool by <a href="https://www.termsfeed.com/">TermsFeed</a></noscript>
+  <a href="#" id="open_preferences_center">Update cookies preferences</a>
   <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 p-4 bg-slate-900 bg-opacity-95 backdrop-blur-md shadow-2xl">
     <div class="container mx-auto flex justify-between items-center">
       <a href="index.html" class="text-2xl font-bold text-white tracking-wider gradient-text"><i class="fas fa-mountain mr-2"></i>Eastern Sojourner</a>
@@ -49,8 +65,8 @@
           <h1 class="text-6xl md:text-8xl font-extrabold mb-4">Meghalaya</h1>
           <p class="text-2xl md:text-3xl text-gray-200 mb-8">Living root bridges • misty escarpments • river country</p>
           <div class="flex flex-wrap justify-center gap-4">
-            <a href="#places" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white font-bold py-3 px-8 rounded-full transition">Explore the state</a>
-            <a href="#itinerary" class="border-2 border-white text-white font-bold py-3 px-8 rounded-full transition hover:bg-white hover:text-gray-900"><i class="fas fa-route mr-2"></i>Plan a route</a>
+            <a href="#hotels" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white font-bold py-3 px-8 rounded-full transition"><i class="fas fa-bed mr-2"></i>Find Stays</a>
+            <a href="#itinerary" class="border-2 border-white text-white font-bold py-3 px-8 rounded-full transition hover:bg-white hover:text-gray-900"><i class="fas fa-route mr-2"></i>Plan Itinerary</a>
           </div>
         </div>
       </div>
@@ -59,11 +75,35 @@
   </section>
 
   <section class="py-16 bg-gradient-to-r from-indigo-900 via-purple-900 to-indigo-900">
-    <div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-6">
+    <div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-5 gap-6">
       <div class="glass-card p-6 rounded-lg text-center"><i class="fas fa-cloud-sun text-4xl text-indigo-400 mb-3"></i><h2 class="font-semibold text-white mb-2">Best time</h2><p class="text-gray-300">October–April for clearer trails; monsoon brings dramatic rain and lush scenery.</p></div>
       <div class="glass-card p-6 rounded-lg text-center"><i class="fas fa-city text-4xl text-purple-400 mb-3"></i><h2 class="font-semibold text-white mb-2">Capital</h2><p class="text-gray-300">Shillong, the hill town known as the Scotland of the East.</p></div>
       <div class="glass-card p-6 rounded-lg text-center"><i class="fas fa-language text-4xl text-blue-400 mb-3"></i><h2 class="font-semibold text-white mb-2">Communities</h2><p class="text-gray-300">Khasi, Jaintia and Garo heritage; English is widely used.</p></div>
       <div class="glass-card p-6 rounded-lg text-center"><i class="fas fa-plane text-4xl text-yellow-400 mb-3"></i><h2 class="font-semibold text-white mb-2">Gateway</h2><p class="text-gray-300">Guwahati is the main rail and air gateway; Shillong has Umroi Airport.</p></div>
+      <div class="glass-card p-6 rounded-lg text-center"><i class="fas fa-water text-4xl text-cyan-400 mb-3"></i><h2 class="font-semibold text-white mb-2">Known for</h2><p class="text-gray-300">Living root bridges, waterfalls, caves and river valleys.</p></div>
+    </div>
+  </section>
+
+  <section class="py-20 bg-gradient-to-b from-slate-800 to-slate-900">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-12 gradient-text"><i class="fas fa-plane mr-3"></i>Getting There & Around</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <article class="glass-card p-6 rounded-lg"><div class="bg-blue-600 w-16 h-16 rounded-full flex items-center justify-center mb-4"><i class="fas fa-plane text-3xl"></i></div><h3 class="text-xl font-bold text-white mb-3">By Air</h3><p class="text-gray-400">Shillong Airport at Umroi is the closest airport to the capital, while Guwahati in Assam is the main gateway used by many visitors. Check current flight schedules and onward transfers before booking.</p></article>
+        <article class="glass-card p-6 rounded-lg"><div class="bg-green-600 w-16 h-16 rounded-full flex items-center justify-center mb-4"><i class="fas fa-train text-3xl"></i></div><h3 class="text-xl font-bold text-white mb-3">By Train</h3><p class="text-gray-400">Guwahati is the most practical major railhead for many Meghalaya itineraries. From there, continue to Shillong by road and arrange onward transport to your chosen base.</p></article>
+        <article class="glass-card p-6 rounded-lg"><div class="bg-purple-600 w-16 h-16 rounded-full flex items-center justify-center mb-4"><i class="fas fa-car text-3xl"></i></div><h3 class="text-xl font-bold text-white mb-3">By Road</h3><p class="text-gray-400">Taxis, shared vehicles and buses connect Guwahati with Shillong. Local taxis and hired cars are useful for sightseeing, but travel between towns can take longer than the map suggests.</p></article>
+      </div>
+      <div class="glass-card p-6 rounded-lg mt-8"><h3 class="text-xl font-bold text-white mb-3"><i class="fas fa-route text-indigo-400 mr-2"></i>Getting around the state</h3><p class="text-gray-300">Choose a base for each cluster of sights: Shillong for the Khasi Hills, Sohra for waterfalls and treks, and Jowai or Tura for longer trips into the Jaintia or Garo Hills. Arrange return transport in advance for rural areas and avoid packing too many long drives into one day.</p></div>
+    </div>
+  </section>
+
+  <section class="py-20 bg-slate-900">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-10 gradient-text text-center"><i class="fas fa-cloud-rain mr-3"></i>Weather & When to Visit</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <article class="glass-card p-6 rounded-lg"><i class="fas fa-sun text-3xl text-yellow-400 mb-4"></i><h3 class="text-xl font-bold text-white mb-3">Clearer travel months</h3><p class="text-gray-400">The cooler, generally drier months are popular for sightseeing and walking. Pack layers for changing temperatures between Shillong, the plateau and the valleys.</p></article>
+        <article class="glass-card p-6 rounded-lg"><i class="fas fa-cloud-showers-heavy text-3xl text-blue-400 mb-4"></i><h3 class="text-xl font-bold text-white mb-3">Monsoon season</h3><p class="text-gray-400">Heavy rain turns the hills lush and waterfalls powerful, but can affect roads and trails. Check local weather and advisories, and keep your itinerary flexible.</p></article>
+        <article class="glass-card p-6 rounded-lg"><i class="fas fa-leaf text-3xl text-green-400 mb-4"></i><h3 class="text-xl font-bold text-white mb-3">What to pack</h3><p class="text-gray-400">Bring a waterproof layer, quick-drying clothes and shoes with good grip. For hikes, carry water, a small first-aid kit and a charged phone; conditions can change quickly.</p></article>
+      </div>
     </div>
   </section>
 
@@ -84,13 +124,40 @@
 
   <section class="py-20 bg-slate-900">
     <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
-      <div><h2 class="text-4xl font-bold mb-6 gradient-text">Travel thoughtfully</h2><div class="space-y-5 text-gray-300">
+      <div><h2 class="text-4xl font-bold mb-6 gradient-text"><i class="fas fa-lightbulb mr-3"></i>Essential Travel Tips</h2><div class="space-y-5 text-gray-300">
         <p><i class="fas fa-cloud-rain text-indigo-400 mr-3"></i><strong class="text-white">Plan around the weather.</strong> Heavy rain can change road and trail conditions quickly. Keep flexibility in your schedule and check locally before setting out.</p>
         <p><i class="fas fa-hiking text-purple-400 mr-3"></i><strong class="text-white">Respect the trail.</strong> Root bridges and waterfall routes involve long stairways, slippery paths and village land. Hire local guides where recommended and carry water and footwear with grip.</p>
         <p><i class="fas fa-car text-blue-400 mr-3"></i><strong class="text-white">Allow time for roads.</strong> Journeys are scenic but can be slow. Start early, avoid overfilling each day and confirm transport availability in advance.</p>
         <p><i class="fas fa-hands-helping text-green-400 mr-3"></i><strong class="text-white">Support local hosts.</strong> Choose community-run stays and guides, carry out your litter and follow local customs at sacred groves and villages.</p>
       </div></div>
       <img src="images/Meghalaya Falls.jpg" alt="Waterfall descending through Meghalaya forest" class="rounded-2xl w-full h-96 object-cover shadow-2xl">
+    </div>
+  </section>
+
+  <section class="py-20 bg-slate-900">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-4 gradient-text"><i class="fas fa-utensils mr-3"></i>Local Cuisine & Food</h2>
+      <p class="text-gray-400 mb-10 max-w-3xl">Meghalaya's food traditions reflect Khasi, Jaintia and Garo communities, local ingredients and distinct regional cooking.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <article class="glass-card p-6 rounded-lg"><h3 class="text-xl font-bold text-white mb-3">Jadoh & dohkhleh</h3><p class="text-gray-400">Try jadoh, a Khasi rice dish commonly prepared with meat, and dohkhleh, a pork salad. Ask about ingredients and preparation when ordering.</p></article>
+        <article class="glass-card p-6 rounded-lg"><h3 class="text-xl font-bold text-white mb-3">Tungrymbai & local produce</h3><p class="text-gray-400">Tungrymbai is a fermented soybean preparation often cooked with black sesame. Seasonal greens, bamboo shoots, mushrooms and local rice also feature in regional meals.</p></article>
+        <article class="glass-card p-6 rounded-lg"><h3 class="text-xl font-bold text-white mb-3">Explore beyond Shillong</h3><p class="text-gray-400">Look for regional dishes in local markets and family-run eateries. Garo and Jaintia food traditions have their own specialties; ask hosts for recommendations and mention dietary needs clearly.</p></article>
+      </div>
+      <p class="text-gray-500 text-sm mt-6">Food names and recipes vary across communities and households. Official visitor information: <a class="text-indigo-300 hover:text-white underline" href="https://www.meghalayatourism.in/explore/about-meghalaya/culinary-heritage/" target="_blank" rel="noopener noreferrer">Meghalaya Tourism culinary heritage</a>.</p>
+    </div>
+  </section>
+
+  <section id="hotels" class="py-20 bg-gradient-to-b from-slate-800 to-slate-900">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-4 gradient-text"><i class="fas fa-bed mr-3"></i>Where to Stay</h2>
+      <p class="text-gray-400 mb-10 max-w-3xl">Choose accommodation around the sights you want to visit. Staying overnight near a destination can reduce long return drives and leave more time for walks.</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article class="glass-card p-6 rounded-lg"><i class="fas fa-city text-3xl text-indigo-400 mb-4"></i><h3 class="text-xl font-bold text-white mb-3">Shillong</h3><p class="text-gray-400">A practical base for town amenities, restaurants and day trips around the Khasi Hills. Compare central stays with quieter neighborhoods.</p></article>
+        <article class="glass-card p-6 rounded-lg"><i class="fas fa-water text-3xl text-blue-400 mb-4"></i><h3 class="text-xl font-bold text-white mb-3">Sohra (Cherrapunji)</h3><p class="text-gray-400">Stay near the plateau's viewpoints and waterfall routes. For Nongriat treks, check trail access and arrange a suitable overnight plan locally.</p></article>
+        <article class="glass-card p-6 rounded-lg"><i class="fas fa-home text-3xl text-purple-400 mb-4"></i><h3 class="text-xl font-bold text-white mb-3">Dawki & Mawlynnong</h3><p class="text-gray-400">Guesthouses and homestays make it possible to explore the southern border area at a slower pace. Confirm meals, transport and check-in details before arrival.</p></article>
+        <article class="glass-card p-6 rounded-lg"><i class="fas fa-mountain text-3xl text-green-400 mb-4"></i><h3 class="text-xl font-bold text-white mb-3">Jowai or Tura</h3><p class="text-gray-400">Consider an overnight stay when exploring the Jaintia or Garo Hills. Availability and services vary outside major towns, so plan ahead.</p></article>
+      </div>
+      <div class="glass-card p-6 rounded-lg mt-8"><h3 class="text-xl font-bold text-white mb-2">Booking notes</h3><p class="text-gray-400">Check recent reviews, location, cancellation terms and transport options before booking. Reserve early for busy holiday periods and confirm directly with rural homestays about arrival times and amenities.</p></div>
     </div>
   </section>
 
@@ -108,14 +175,29 @@
   </section>
 
   <section class="py-20 bg-slate-900">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-12 gradient-text text-center"><i class="fas fa-camera mr-3"></i>Meghalaya Gallery</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="h-56 md:h-64 rounded-lg overflow-hidden"><img src="images/Meghalaya Falls.jpg" alt="Waterfall among green hills in Meghalaya" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"></div>
+        <div class="h-56 md:h-64 rounded-lg overflow-hidden"><img src="images/Meghalaya Root bridges.jpg" alt="Living root bridge in Meghalaya forest" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"></div>
+        <div class="h-56 md:h-64 rounded-lg overflow-hidden"><img src="images/Dawki, Meghalaya.jpg" alt="River landscape near Dawki, Meghalaya" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"></div>
+        <div class="h-56 md:h-64 rounded-lg overflow-hidden"><img src="images/Phe Phe falls, Meghalaya.jpg" alt="Phe Phe Falls in the Jaintia Hills" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"></div>
+      </div>
+      <p class="text-center text-gray-400 mt-6">Water, forest and hill country across Meghalaya</p>
+    </div>
+  </section>
+
+  <section class="py-20 bg-slate-900">
     <div class="container mx-auto px-6"><h2 class="text-4xl font-bold mb-12 gradient-text text-center">Frequently asked questions</h2><div class="max-w-4xl mx-auto space-y-4">
       <div class="glass-card rounded-lg overflow-hidden"><button onclick="toggleFAQ(1)" class="w-full p-6 text-left flex justify-between items-center"><span class="text-lg font-semibold text-white">When is the best time to visit?</span><i class="fas fa-chevron-down text-indigo-400"></i></button><div id="faq-1" class="hidden px-6 pb-6 text-gray-400">October to April is generally drier and suits trekking and sightseeing. The monsoon season brings very heavy rain; waterfalls are striking, but travel plans need flexibility.</div></div>
       <div class="glass-card rounded-lg overflow-hidden"><button onclick="toggleFAQ(2)" class="w-full p-6 text-left flex justify-between items-center"><span class="text-lg font-semibold text-white">How do I reach Meghalaya?</span><i class="fas fa-chevron-down text-indigo-400"></i></button><div id="faq-2" class="hidden px-6 pb-6 text-gray-400">Most visitors travel via Guwahati, Assam, and continue by road to Shillong. Check current flight, rail and road connections when booking; local taxis and shared transport serve many routes.</div></div>
-      <div class="glass-card rounded-lg overflow-hidden"><button onclick="toggleFAQ(3)" class="w-full p-6 text-left flex justify-between items-center"><span class="text-lg font-semibold text-white">Are permits needed?</span><i class="fas fa-chevron-down text-indigo-400"></i></button><div id="faq-3" class="hidden px-6 pb-6 text-gray-400">Meghalaya does not generally require the Inner Line Permit used by some neighboring states for ordinary tourist visits. Check current entry rules and local requirements before travel, especially for restricted or border areas.</div></div>
+      <div class="glass-card rounded-lg overflow-hidden"><button onclick="toggleFAQ(3)" class="w-full p-6 text-left flex justify-between items-center"><span class="text-lg font-semibold text-white">Are permits needed?</span><i class="fas fa-chevron-down text-indigo-400"></i></button><div id="faq-3" class="hidden px-6 pb-6 text-gray-400">Indian nationals usually do not need a permit for a regular visit. Requirements can vary by traveler and destination, so check current rules before travel, especially for restricted or border areas. <a class="text-indigo-300 underline" href="https://www.meghalayatourism.in/plan/travel-tools/faqs-%26-planning-help/" target="_blank" rel="noopener noreferrer">See Meghalaya Tourism visitor FAQs</a>.</div></div>
+      <div class="glass-card rounded-lg overflow-hidden"><button onclick="toggleFAQ(4)" class="w-full p-6 text-left flex justify-between items-center"><span class="text-lg font-semibold text-white">How difficult is the Nongriat Double Decker Root Bridge trek?</span><i class="fas fa-chevron-down text-indigo-400"></i></button><div id="faq-4" class="hidden px-6 pb-6 text-gray-400">The route from Tyrna involves roughly 3,000 stone steps downhill, followed by the return climb. It is strenuous; wear shoes with grip, carry water and consider arranging a local guide. Check trail conditions before setting out. <a class="text-indigo-300 underline" href="https://www.meghalayatourism.in/explore/destinations/by-interest/living-root-bridges/nongriat/" target="_blank" rel="noopener noreferrer">Official Nongriat trail information</a>.</div></div>
+      <div class="glass-card rounded-lg overflow-hidden"><button onclick="toggleFAQ(5)" class="w-full p-6 text-left flex justify-between items-center"><span class="text-lg font-semibold text-white">Should I book stays in advance?</span><i class="fas fa-chevron-down text-indigo-400"></i></button><div id="faq-5" class="hidden px-6 pb-6 text-gray-400">Booking ahead is a good idea during busy holiday periods and for small homestays outside Shillong. Confirm availability, meals, arrival time and transport directly with your host.</div></div>
     </div></div>
   </section>
 
-  <footer class="bg-slate-900 border-t border-indigo-800"><div class="container mx-auto py-10 px-6 flex flex-col md:flex-row justify-between gap-4 text-gray-400"><p><span class="gradient-text font-bold">Eastern Sojourner</span> · Discover Northeast India</p><div class="flex gap-6"><a href="index.html" class="hover:text-indigo-400">Home</a><a href="privacy-policy.html" class="hover:text-indigo-400">Privacy</a><a href="index.html#contact" class="hover:text-indigo-400">Contact</a></div><p>© <span id="year">2026</span> Eastern Sojourner</p></div></footer>
+  <footer class="bg-slate-900 border-t border-indigo-800"><div class="container mx-auto py-10 px-6 flex flex-col md:flex-row justify-between gap-4 text-gray-400"><p><span class="gradient-text font-bold">Eastern Sojourner</span> · Discover Northeast India</p><div class="flex gap-6"><a href="index.html" class="hover:text-indigo-400">Home</a><a href="#hotels" class="hover:text-indigo-400">Stays</a><a href="privacy-policy.html" class="hover:text-indigo-400">Privacy</a><a href="index.html#contact" class="hover:text-indigo-400">Contact</a></div><p>© <span id="year">2026</span> Eastern Sojourner</p></div></footer>
   <button id="backToTop" aria-label="Back to top" class="fixed bottom-8 right-8 bg-gradient-to-r from-indigo-600 to-purple-600 text-white p-3 rounded-full shadow-lg opacity-0 transition-all duration-300 hover:scale-110 z-50"><i class="fas fa-arrow-up"></i></button>
   <script src="script.js"></script>
   <script src="states.js"></script>
